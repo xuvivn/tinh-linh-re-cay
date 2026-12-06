@@ -1,0 +1,24 @@
+{
+  "project": "tinh-linh-re-cay",
+  "default_language": "vi",
+  "target_age": "5-8",
+  "style_reference": "Cổ tích thiên nhiên Việt Nam theo tinh thần Waldorf",
+  "total_books": 3,
+  "total_chapters": 56,
+  "total_illustrations": 16,
+  "shared_assets": {
+    "images_dir": "assets/images"
+  },
+  "languages": [
+    {
+      "code": "vi",
+      "bcp47": "vi-VN",
+      "name": "Vietnamese",
+      "native_name": "Tiếng Việt",
+      "title": "Tinh Linh Rễ Cây — Bí Mật Lòng Đất Và Hang Đá Bạc",
+      "readme": "locales/vi/README.md",
+      "index_file": "locales/vi/story-index.json",
+      "base_dir": "locales/vi"
+    }
+  ]
+}

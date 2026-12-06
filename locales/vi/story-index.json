@@ -1,0 +1,1641 @@
+{
+  "title": "Tinh Linh Rễ Cây — Bí Mật Lòng Đất Và Hang Đá Bạc",
+  "language": "vi",
+  "target_age": "5–8 tuổi",
+  "style_reference": "Cổ tích thiên nhiên Việt Nam theo tinh thần Waldorf",
+  "total_books": 3,
+  "total_chapters": 56,
+  "total_illustrations": 16,
+  "levels": [
+    {
+      "level": 0,
+      "name": "Không gian bối cảnh & Linh hồn câu chuyện",
+      "dir": "level-0-context",
+      "overview_file": "level-0-context/00-epic-soul-overview.md",
+      "ancient_books": []
+    },
+    {
+      "level": 1,
+      "name": "Toàn văn câu chuyện (Độ tuổi 5–8 tuổi)",
+      "dir": "level-1-full-text",
+      "files": [
+        "level-1-full-text/book-1-little-root-spirit.md",
+        "level-1-full-text/book-2-seven-silver-peaks.md",
+        "level-1-full-text/book-3-deep-earth-kingdoms.md"
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Dàn ý chi tiết (Độ tuổi 5–8 tuổi)",
+      "dir": "level-2-detailed-outline",
+      "files": [
+        "level-2-detailed-outline/book-1-little-root-spirit.md",
+        "level-2-detailed-outline/book-2-seven-silver-peaks.md",
+        "level-2-detailed-outline/book-3-deep-earth-kingdoms.md"
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Dàn ý tóm tắt chuẩn mực (56 Chương)",
+      "dir": "level-3-summary-outline",
+      "file": "level-3-summary-outline/chapter-summaries.md"
+    },
+    {
+      "level": 4,
+      "name": "Tranh gợi nhớ thuần hình ảnh (16 Tranh theo Cụm Chương)",
+      "dir": "level-4-visual-prompts",
+      "gallery_file": "level-4-visual-prompts/illustration-gallery.md",
+      "images_dir": "assets/images",
+      "prompt_spec_file": "level-4-visual-prompts/prompts-16-scenes.md"
+    }
+  ],
+  "books": [
+    {
+      "id": "quyen-1",
+      "number": 1,
+      "slug": "quyen-1-chu-tinh-linh-re-non-duoi-goc-da-gia",
+      "title": "Quyển I: Chú Tinh Linh Rễ Non Dưới Gốc Đa Già",
+      "subtitle": "Chuyện Ru Êm Mùa Xuân Hạ Thu Đông Của Mầm Đất (5–6 Tuổi)",
+      "is_epilogue": false,
+      "illustration_style": "wet_on_wet_watercolor_soft_moss_and_amber",
+      "total_chapters": 14,
+      "level_0_file": "level-0-context/book-1-little-root-spirit.md",
+      "level_1_file": "level-1-full-text/book-1-little-root-spirit.md",
+      "level_2_file": "level-2-detailed-outline/book-1-little-root-spirit.md"
+    },
+    {
+      "id": "quyen-2",
+      "number": 2,
+      "slug": "quyen-2-hanh-trinh-vuot-bay-ngon-nui-da-bac",
+      "title": "Quyển II: Hành Trình Vượt Bảy Ngọn Núi Đá Bạc",
+      "subtitle": "Chuyến Đi Của Sỏi Biếc Tới Hang Thạch Anh Trăng Cứu Cây Đa Thiêng",
+      "is_epilogue": false,
+      "illustration_style": "wet_on_wet_watercolor_soft_moss_and_amber",
+      "total_chapters": 18,
+      "level_0_file": "level-0-context/book-2-seven-silver-peaks.md",
+      "level_1_file": "level-1-full-text/book-2-seven-silver-peaks.md",
+      "level_2_file": "level-2-detailed-outline/book-2-seven-silver-peaks.md"
+    },
+    {
+      "id": "quyen-3",
+      "number": 3,
+      "slug": "quyen-3-chu-tinh-linh-tinh-nghich-o-long-dat-sau",
+      "title": "Quyển III: Chú Tinh Linh Tinh Nghịch Ở Lòng Đất Sâu",
+      "subtitle": "Hành Trình Lớn Khôn Của Tí Tách Qua Xứ Khoáng Thạch Và Lò Rèn Núi Mẹ",
+      "is_epilogue": false,
+      "illustration_style": "wet_on_wet_watercolor_soft_moss_and_amber",
+      "total_chapters": 24,
+      "level_0_file": "level-0-context/book-3-deep-earth-kingdoms.md",
+      "level_1_file": "level-1-full-text/book-3-deep-earth-kingdoms.md",
+      "level_2_file": "level-2-detailed-outline/book-3-deep-earth-kingdoms.md"
+    }
+  ],
+  "illustrations": [
+    {
+      "id": "tranh-01",
+      "number": 1,
+      "book_id": "quyen-1",
+      "chapters_ref": "Chương 1–4",
+      "title": "Ngôi Nhà Dưới Gốc Đa Già Và Tiếng Gõ Cửa Mùa Xuân",
+      "image": "assets/images/canh-01-mam-dat-goc-da.png",
+      "image_generated": false
+    },
+    {
+      "id": "tranh-02",
+      "number": 2,
+      "book_id": "quyen-1",
+      "chapters_ref": "Chương 5–7",
+      "title": "Áo Choàng Rêu Xanh, Bác Giun Đất Và Cô Bọ Rùa",
+      "image": "assets/images/canh-02-ao-reu-va-ban-be.png",
+      "image_generated": false
+    },
+    {
+      "id": "tranh-03",
+      "number": 3,
+      "book_id": "quyen-1",
+      "chapters_ref": "Chương 8–11",
+      "title": "Đèn Sương Dẫn Bé Đom Đóm Và Hạt Dẻ Ủ Chăn Lá Thu",
+      "image": "assets/images/canh-03-dom-dom-va-hat-de.png",
+      "image_generated": false
+    },
+    {
+      "id": "tranh-04",
+      "number": 4,
+      "book_id": "quyen-1",
+      "chapters_ref": "Chương 12–14",
+      "title": "Bếp Lửa Hạt Thông Trong Hang Căn Đợi Nắng Xuân Về",
+      "image": "assets/images/canh-04-bep-hat-thong-mua-dong.png",
+      "image_generated": false
+    },
+    {
+      "id": "tranh-05",
+      "number": 5,
+      "book_id": "quyen-2",
+      "chapters_ref": "Chương 1–3",
+      "title": "Cây Gậy Rễ Mây Và Thung Lũng Tre Thì Thầm",
+      "image": "assets/images/canh-05-soi-biec-len-duong.png",
+      "image_generated": false
+    },
+    {
+      "id": "tranh-06",
+      "number": 6,
+      "book_id": "quyen-2",
+      "chapters_ref": "Chương 4–6",
+      "title": "Bác Cua Đá Suối Trong Và Cây Cầu Sương Mù Trên Vực",
+      "image": "assets/images/canh-06-cau-suong-mu.png",
+      "image_generated": false
+    },
+    {
+      "id": "tranh-07",
+      "number": 7,
+      "book_id": "quyen-2",
+      "chapters_ref": "Chương 7–9",
+      "title": "Rừng Nấm Phát Sáng Và Đại Sảnh Thạch Nhũ Vọng Âm",
+      "image": "assets/images/canh-07-dai-sanh-thach-nhu.png",
+      "image_generated": false
+    },
+    {
+      "id": "tranh-08",
+      "number": 8,
+      "book_id": "quyen-2",
+      "chapters_ref": "Chương 10–13",
+      "title": "Cửa Vòm Bạc Và Mảnh Thạch Anh Trong Suốt Hang Trăng",
+      "image": "assets/images/canh-08-hang-thach-anh-trang.png",
+      "image_generated": false
+    },
+    {
+      "id": "tranh-09",
+      "number": 9,
+      "book_id": "quyen-2",
+      "chapters_ref": "Chương 14–18",
+      "title": "Đặt Tinh Thể Vào Trái Tim Rễ Già Và Khu Rừng Hồi Sinh",
+      "image": "assets/images/canh-09-rung-hoi-sinh.png",
+      "image_generated": false
+    },
+    {
+      "id": "tranh-10",
+      "number": 10,
+      "book_id": "quyen-3",
+      "chapters_ref": "Chương 1–4",
+      "title": "Trò Nghịch Ngợm Dưới Vòm Lá Và Phiên Họp Hội Đồng Rễ",
+      "image": "assets/images/canh-10-hoi-dong-re-cay.png",
+      "image_generated": false
+    },
+    {
+      "id": "tranh-11",
+      "number": 11,
+      "book_id": "quyen-3",
+      "chapters_ref": "Chương 5–7",
+      "title": "Dòng Sông Nhựa Cây Hổ Phách Và Xưởng Vàng Sa Khoáng",
+      "image": "assets/images/canh-11-song-nhua-ho-phach.png",
+      "image_generated": false
+    },
+    {
+      "id": "tranh-12",
+      "number": 12,
+      "book_id": "quyen-3",
+      "chapters_ref": "Chương 8–11",
+      "title": "Ánh Đèn Sự Thật Và Ngọn Lửa Hiền Hòa Trong Lò Rèn Đá",
+      "image": "assets/images/canh-12-lo-ren-da-nong.png",
+      "image_generated": false
+    },
+    {
+      "id": "tranh-13",
+      "number": 13,
+      "book_id": "quyen-3",
+      "chapters_ref": "Chương 12–14",
+      "title": "Vua Núi Thạch Nhũ Và Khu Vườn Hoa Pha Lê Ngàn Năm",
+      "image": "assets/images/canh-13-vuon-hoa-pha-le.png",
+      "image_generated": false
+    },
+    {
+      "id": "tranh-14",
+      "number": 14,
+      "book_id": "quyen-3",
+      "chapters_ref": "Chương 15–18",
+      "title": "Chiếc Vòng Bạc Bên Suối Cạn Và Đêm Trả Kỷ Vật Trên Bệ Cửa",
+      "image": "assets/images/canh-14-lang-nguoi-bia-rung.png",
+      "image_generated": false
+    },
+    {
+      "id": "tranh-15",
+      "number": 15,
+      "book_id": "quyen-3",
+      "chapters_ref": "Chương 19–21",
+      "title": "Chú Chó Vàng Dưới Trăng Và Cứu Vẹm Xám Trong Bẫy Đá",
+      "image": "assets/images/canh-15-cuu-vem-xam.png",
+      "image_generated": false
+    },
+    {
+      "id": "tranh-16",
+      "number": 16,
+      "book_id": "quyen-3",
+      "chapters_ref": "Chương 22–24",
+      "title": "Ngọn Đèn Thạch Anh Thật Và Đêm Đón Xuân Toàn Dải Núi",
+      "image": "assets/images/canh-16-ngon-den-thach-anh.png",
+      "image_generated": false
+    }
+  ],
+  "chapters": [
+    {
+      "id": "quyen-1-chuong-01",
+      "global_number": 1,
+      "book_id": "quyen-1",
+      "chapter_number": 1,
+      "section": "Phần I",
+      "title": "Ngôi Nhà Nhỏ Dưới Gốc Đa Cổ Thụ",
+      "is_epilogue": false,
+      "illustration_id": "tranh-01",
+      "image": "assets/images/canh-01-mam-dat-goc-da.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-1-little-root-spirit.md"
+        },
+        "level_1": "level-1-full-text/book-1-little-root-spirit.md",
+        "level_2": "level-2-detailed-outline/book-1-little-root-spirit.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-01-mam-dat-goc-da.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-1-chuong-02",
+      "global_number": 2,
+      "book_id": "quyen-1",
+      "chapter_number": 2,
+      "section": "Phần I",
+      "title": "Tiếng Gõ Cửa Mùa Xuân Đánh Thức Hạt Gạo Rừng",
+      "is_epilogue": false,
+      "illustration_id": "tranh-01",
+      "image": "assets/images/canh-01-mam-dat-goc-da.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-1-little-root-spirit.md"
+        },
+        "level_1": "level-1-full-text/book-1-little-root-spirit.md",
+        "level_2": "level-2-detailed-outline/book-1-little-root-spirit.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-01-mam-dat-goc-da.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-1-chuong-03",
+      "global_number": 3,
+      "book_id": "quyen-1",
+      "chapter_number": 3,
+      "section": "Phần I",
+      "title": "Mầm Măng Trúc Vươn Vai Đón Mưa Phùn",
+      "is_epilogue": false,
+      "illustration_id": "tranh-01",
+      "image": "assets/images/canh-01-mam-dat-goc-da.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-1-little-root-spirit.md"
+        },
+        "level_1": "level-1-full-text/book-1-little-root-spirit.md",
+        "level_2": "level-2-detailed-outline/book-1-little-root-spirit.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-01-mam-dat-goc-da.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-1-chuong-04",
+      "global_number": 4,
+      "book_id": "quyen-1",
+      "chapter_number": 4,
+      "section": "Phần I",
+      "title": "Dòng Suối Ngầm Đưa Nước Cho Đám Rễ Khát",
+      "is_epilogue": false,
+      "illustration_id": "tranh-01",
+      "image": "assets/images/canh-01-mam-dat-goc-da.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-1-little-root-spirit.md"
+        },
+        "level_1": "level-1-full-text/book-1-little-root-spirit.md",
+        "level_2": "level-2-detailed-outline/book-1-little-root-spirit.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-01-mam-dat-goc-da.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-1-chuong-05",
+      "global_number": 5,
+      "book_id": "quyen-1",
+      "chapter_number": 5,
+      "section": "Phần I",
+      "title": "Chiếc Áo Choàng Bằng Rêu Sau Cơn Mưa Rào",
+      "is_epilogue": false,
+      "illustration_id": "tranh-02",
+      "image": "assets/images/canh-02-ao-reu-va-ban-be.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-1-little-root-spirit.md"
+        },
+        "level_1": "level-1-full-text/book-1-little-root-spirit.md",
+        "level_2": "level-2-detailed-outline/book-1-little-root-spirit.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-02-ao-reu-va-ban-be.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-1-chuong-06",
+      "global_number": 6,
+      "book_id": "quyen-1",
+      "chapter_number": 6,
+      "section": "Phần I",
+      "title": "Đôi Giày Của Bác Giun Đất Nâu",
+      "is_epilogue": false,
+      "illustration_id": "tranh-02",
+      "image": "assets/images/canh-02-ao-reu-va-ban-be.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-1-little-root-spirit.md"
+        },
+        "level_1": "level-1-full-text/book-1-little-root-spirit.md",
+        "level_2": "level-2-detailed-outline/book-1-little-root-spirit.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-02-ao-reu-va-ban-be.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-1-chuong-07",
+      "global_number": 7,
+      "book_id": "quyen-1",
+      "chapter_number": 7,
+      "section": "Phần I",
+      "title": "Cô Bọ Rùa Và Giọt Mật Trên Lá Bàng Non",
+      "is_epilogue": false,
+      "illustration_id": "tranh-02",
+      "image": "assets/images/canh-02-ao-reu-va-ban-be.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-1-little-root-spirit.md"
+        },
+        "level_1": "level-1-full-text/book-1-little-root-spirit.md",
+        "level_2": "level-2-detailed-outline/book-1-little-root-spirit.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-02-ao-reu-va-ban-be.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-1-chuong-08",
+      "global_number": 8,
+      "book_id": "quyen-1",
+      "chapter_number": 8,
+      "section": "Phần I",
+      "title": "Em Bé Đom Đóm Lạc Đường Đêm Hè",
+      "is_epilogue": false,
+      "illustration_id": "tranh-03",
+      "image": "assets/images/canh-03-dom-dom-va-hat-de.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-1-little-root-spirit.md"
+        },
+        "level_1": "level-1-full-text/book-1-little-root-spirit.md",
+        "level_2": "level-2-detailed-outline/book-1-little-root-spirit.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-03-dom-dom-va-hat-de.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-1-chuong-09",
+      "global_number": 9,
+      "book_id": "quyen-1",
+      "chapter_number": 9,
+      "section": "Phần I",
+      "title": "Ngọn Gió Mùa Thu Mang Hạt Dẻ Rơi Xuống Đất",
+      "is_epilogue": false,
+      "illustration_id": "tranh-03",
+      "image": "assets/images/canh-03-dom-dom-va-hat-de.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-1-little-root-spirit.md"
+        },
+        "level_1": "level-1-full-text/book-1-little-root-spirit.md",
+        "level_2": "level-2-detailed-outline/book-1-little-root-spirit.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-03-dom-dom-va-hat-de.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-1-chuong-10",
+      "global_number": 10,
+      "book_id": "quyen-1",
+      "chapter_number": 10,
+      "section": "Phần I",
+      "title": "Kho Báu Nắng Thu Giấu Trong Củ Khoai Rừng",
+      "is_epilogue": false,
+      "illustration_id": "tranh-03",
+      "image": "assets/images/canh-03-dom-dom-va-hat-de.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-1-little-root-spirit.md"
+        },
+        "level_1": "level-1-full-text/book-1-little-root-spirit.md",
+        "level_2": "level-2-detailed-outline/book-1-little-root-spirit.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-03-dom-dom-va-hat-de.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-1-chuong-11",
+      "global_number": 11,
+      "book_id": "quyen-1",
+      "chapter_number": 11,
+      "section": "Phần I",
+      "title": "Những Đêm Sương Giăng Và Lời Ru Của Rễ Cái",
+      "is_epilogue": false,
+      "illustration_id": "tranh-03",
+      "image": "assets/images/canh-03-dom-dom-va-hat-de.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-1-little-root-spirit.md"
+        },
+        "level_1": "level-1-full-text/book-1-little-root-spirit.md",
+        "level_2": "level-2-detailed-outline/book-1-little-root-spirit.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-03-dom-dom-va-hat-de.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-1-chuong-12",
+      "global_number": 12,
+      "book_id": "quyen-1",
+      "chapter_number": 12,
+      "section": "Phần I",
+      "title": "Tấm Chăn Lá Mục Ấm Áp Cho Cả Khu Rừng Ngủ Say",
+      "is_epilogue": false,
+      "illustration_id": "tranh-04",
+      "image": "assets/images/canh-04-bep-hat-thong-mua-dong.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-1-little-root-spirit.md"
+        },
+        "level_1": "level-1-full-text/book-1-little-root-spirit.md",
+        "level_2": "level-2-detailed-outline/book-1-little-root-spirit.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-04-bep-hat-thong-mua-dong.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-1-chuong-13",
+      "global_number": 13,
+      "book_id": "quyen-1",
+      "chapter_number": 13,
+      "section": "Phần I",
+      "title": "Bếp Lửa Hạt Thông Trong Hang Căn Gốc Đa",
+      "is_epilogue": false,
+      "illustration_id": "tranh-04",
+      "image": "assets/images/canh-04-bep-hat-thong-mua-dong.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-1-little-root-spirit.md"
+        },
+        "level_1": "level-1-full-text/book-1-little-root-spirit.md",
+        "level_2": "level-2-detailed-outline/book-1-little-root-spirit.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-04-bep-hat-thong-mua-dong.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-1-chuong-14",
+      "global_number": 14,
+      "book_id": "quyen-1",
+      "chapter_number": 14,
+      "section": "Phần I",
+      "title": "Giấc Mơ Đợi Nắng Xuân Về Dưới Lòng Đất Tĩnh Lặng",
+      "is_epilogue": false,
+      "illustration_id": "tranh-04",
+      "image": "assets/images/canh-04-bep-hat-thong-mua-dong.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-1-little-root-spirit.md"
+        },
+        "level_1": "level-1-full-text/book-1-little-root-spirit.md",
+        "level_2": "level-2-detailed-outline/book-1-little-root-spirit.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-04-bep-hat-thong-mua-dong.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-2-chuong-01",
+      "global_number": 15,
+      "book_id": "quyen-2",
+      "chapter_number": 1,
+      "section": "Phần I",
+      "title": "Cây Đa Thiêng Bỗng Rụng Lá Giữa Mùa Xanh",
+      "is_epilogue": false,
+      "illustration_id": "tranh-05",
+      "image": "assets/images/canh-05-soi-biec-len-duong.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-2-seven-silver-peaks.md"
+        },
+        "level_1": "level-1-full-text/book-2-seven-silver-peaks.md",
+        "level_2": "level-2-detailed-outline/book-2-seven-silver-peaks.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-05-soi-biec-len-duong.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-2-chuong-02",
+      "global_number": 16,
+      "book_id": "quyen-2",
+      "chapter_number": 2,
+      "section": "Phần I",
+      "title": "Cây Gậy Rễ Mây Và Bầu Nước Suối Nguồn",
+      "is_epilogue": false,
+      "illustration_id": "tranh-05",
+      "image": "assets/images/canh-05-soi-biec-len-duong.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-2-seven-silver-peaks.md"
+        },
+        "level_1": "level-1-full-text/book-2-seven-silver-peaks.md",
+        "level_2": "level-2-detailed-outline/book-2-seven-silver-peaks.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-05-soi-biec-len-duong.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-2-chuong-03",
+      "global_number": 17,
+      "book_id": "quyen-2",
+      "chapter_number": 3,
+      "section": "Phần I",
+      "title": "Ngọn Núi Thứ Nhất: Thung Lũng Tre Thì Thầm",
+      "is_epilogue": false,
+      "illustration_id": "tranh-05",
+      "image": "assets/images/canh-05-soi-biec-len-duong.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-2-seven-silver-peaks.md"
+        },
+        "level_1": "level-1-full-text/book-2-seven-silver-peaks.md",
+        "level_2": "level-2-detailed-outline/book-2-seven-silver-peaks.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-05-soi-biec-len-duong.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-2-chuong-04",
+      "global_number": 18,
+      "book_id": "quyen-2",
+      "chapter_number": 4,
+      "section": "Phần I",
+      "title": "Ngọn Núi Thứ Hai: Cứu Bác Cua Đá Kẹt Trong Khe Suối Cạn",
+      "is_epilogue": false,
+      "illustration_id": "tranh-06",
+      "image": "assets/images/canh-06-cau-suong-mu.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-2-seven-silver-peaks.md"
+        },
+        "level_1": "level-1-full-text/book-2-seven-silver-peaks.md",
+        "level_2": "level-2-detailed-outline/book-2-seven-silver-peaks.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-06-cau-suong-mu.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-2-chuong-05",
+      "global_number": 19,
+      "book_id": "quyen-2",
+      "chapter_number": 5,
+      "section": "Phần I",
+      "title": "Ngọn Núi Thứ Ba: Làng Tinh Linh Đẽo Đá Vôi Trắng",
+      "is_epilogue": false,
+      "illustration_id": "tranh-06",
+      "image": "assets/images/canh-06-cau-suong-mu.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-2-seven-silver-peaks.md"
+        },
+        "level_1": "level-1-full-text/book-2-seven-silver-peaks.md",
+        "level_2": "level-2-detailed-outline/book-2-seven-silver-peaks.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-06-cau-suong-mu.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-2-chuong-06",
+      "global_number": 20,
+      "book_id": "quyen-2",
+      "chapter_number": 6,
+      "section": "Phần I",
+      "title": "Ngọn Núi Thứ Tư: Cây Cầu Sương Mù Trên Vực Thẳm",
+      "is_epilogue": false,
+      "illustration_id": "tranh-06",
+      "image": "assets/images/canh-06-cau-suong-mu.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-2-seven-silver-peaks.md"
+        },
+        "level_1": "level-1-full-text/book-2-seven-silver-peaks.md",
+        "level_2": "level-2-detailed-outline/book-2-seven-silver-peaks.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-06-cau-suong-mu.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-2-chuong-07",
+      "global_number": 21,
+      "book_id": "quyen-2",
+      "chapter_number": 7,
+      "section": "Phần I",
+      "title": "Tiếng Gọi Giả Tạo Trong Rừng Nấm Phát Sáng",
+      "is_epilogue": false,
+      "illustration_id": "tranh-07",
+      "image": "assets/images/canh-07-dai-sanh-thach-nhu.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-2-seven-silver-peaks.md"
+        },
+        "level_1": "level-1-full-text/book-2-seven-silver-peaks.md",
+        "level_2": "level-2-detailed-outline/book-2-seven-silver-peaks.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-07-dai-sanh-thach-nhu.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-2-chuong-08",
+      "global_number": 22,
+      "book_id": "quyen-2",
+      "chapter_number": 8,
+      "section": "Phần I",
+      "title": "Ngọn Núi Thứ Năm: Đại Sảnh Thạch Nhũ Vọng Âm",
+      "is_epilogue": false,
+      "illustration_id": "tranh-07",
+      "image": "assets/images/canh-07-dai-sanh-thach-nhu.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-2-seven-silver-peaks.md"
+        },
+        "level_1": "level-1-full-text/book-2-seven-silver-peaks.md",
+        "level_2": "level-2-detailed-outline/book-2-seven-silver-peaks.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-07-dai-sanh-thach-nhu.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-2-chuong-09",
+      "global_number": 23,
+      "book_id": "quyen-2",
+      "chapter_number": 9,
+      "section": "Phần I",
+      "title": "Những Hòn Cuội Biết Hát Dưới Dòng Sông Ngầm",
+      "is_epilogue": false,
+      "illustration_id": "tranh-07",
+      "image": "assets/images/canh-07-dai-sanh-thach-nhu.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-2-seven-silver-peaks.md"
+        },
+        "level_1": "level-1-full-text/book-2-seven-silver-peaks.md",
+        "level_2": "level-2-detailed-outline/book-2-seven-silver-peaks.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-07-dai-sanh-thach-nhu.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-2-chuong-10",
+      "global_number": 24,
+      "book_id": "quyen-2",
+      "chapter_number": 10,
+      "section": "Phần I",
+      "title": "Ngọn Núi Thứ Sáu: Thử Thách Của Gió Bắc Giá Lạnh",
+      "is_epilogue": false,
+      "illustration_id": "tranh-08",
+      "image": "assets/images/canh-08-hang-thach-anh-trang.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-2-seven-silver-peaks.md"
+        },
+        "level_1": "level-1-full-text/book-2-seven-silver-peaks.md",
+        "level_2": "level-2-detailed-outline/book-2-seven-silver-peaks.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-08-hang-thach-anh-trang.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-2-chuong-11",
+      "global_number": 25,
+      "book_id": "quyen-2",
+      "chapter_number": 11,
+      "section": "Phần I",
+      "title": "Cửa Vòm Bằng Bạc Của Đỉnh Núi Thứ Bảy",
+      "is_epilogue": false,
+      "illustration_id": "tranh-08",
+      "image": "assets/images/canh-08-hang-thach-anh-trang.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-2-seven-silver-peaks.md"
+        },
+        "level_1": "level-1-full-text/book-2-seven-silver-peaks.md",
+        "level_2": "level-2-detailed-outline/book-2-seven-silver-peaks.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-08-hang-thach-anh-trang.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-2-chuong-12",
+      "global_number": 26,
+      "book_id": "quyen-2",
+      "chapter_number": 12,
+      "section": "Phần I",
+      "title": "Ánh Trăng Rơi Vào Hang Đá Trong Suốt",
+      "is_epilogue": false,
+      "illustration_id": "tranh-08",
+      "image": "assets/images/canh-08-hang-thach-anh-trang.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-2-seven-silver-peaks.md"
+        },
+        "level_1": "level-1-full-text/book-2-seven-silver-peaks.md",
+        "level_2": "level-2-detailed-outline/book-2-seven-silver-peaks.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-08-hang-thach-anh-trang.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-2-chuong-13",
+      "global_number": 27,
+      "book_id": "quyen-2",
+      "chapter_number": 13,
+      "section": "Phần I",
+      "title": "Kho Báu Đá Lấp Lánh Và Viên Thạch Anh Nhỏ Nhất",
+      "is_epilogue": false,
+      "illustration_id": "tranh-08",
+      "image": "assets/images/canh-08-hang-thach-anh-trang.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-2-seven-silver-peaks.md"
+        },
+        "level_1": "level-1-full-text/book-2-seven-silver-peaks.md",
+        "level_2": "level-2-detailed-outline/book-2-seven-silver-peaks.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-08-hang-thach-anh-trang.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-2-chuong-14",
+      "global_number": 28,
+      "book_id": "quyen-2",
+      "chapter_number": 14,
+      "section": "Phần I",
+      "title": "Lời Hứa Với Rừng Cây Trước Khi Quay Về",
+      "is_epilogue": false,
+      "illustration_id": "tranh-09",
+      "image": "assets/images/canh-09-rung-hoi-sinh.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-2-seven-silver-peaks.md"
+        },
+        "level_1": "level-1-full-text/book-2-seven-silver-peaks.md",
+        "level_2": "level-2-detailed-outline/book-2-seven-silver-peaks.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-09-rung-hoi-sinh.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-2-chuong-15",
+      "global_number": 29,
+      "book_id": "quyen-2",
+      "chapter_number": 15,
+      "section": "Phần I",
+      "title": "Đường Về Dễ Dàng Nhờ Những Người Bạn Cũ",
+      "is_epilogue": false,
+      "illustration_id": "tranh-09",
+      "image": "assets/images/canh-09-rung-hoi-sinh.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-2-seven-silver-peaks.md"
+        },
+        "level_1": "level-1-full-text/book-2-seven-silver-peaks.md",
+        "level_2": "level-2-detailed-outline/book-2-seven-silver-peaks.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-09-rung-hoi-sinh.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-2-chuong-16",
+      "global_number": 30,
+      "book_id": "quyen-2",
+      "chapter_number": 16,
+      "section": "Phần I",
+      "title": "Đặt Mảnh Thạch Anh Xuống Trái Tim Rễ Già",
+      "is_epilogue": false,
+      "illustration_id": "tranh-09",
+      "image": "assets/images/canh-09-rung-hoi-sinh.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-2-seven-silver-peaks.md"
+        },
+        "level_1": "level-1-full-text/book-2-seven-silver-peaks.md",
+        "level_2": "level-2-detailed-outline/book-2-seven-silver-peaks.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-09-rung-hoi-sinh.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-2-chuong-17",
+      "global_number": 31,
+      "book_id": "quyen-2",
+      "chapter_number": 17,
+      "section": "Phần I",
+      "title": "Những Chồi Non Bật Nở Khắp Gốc Đa Cổ Thụ",
+      "is_epilogue": false,
+      "illustration_id": "tranh-09",
+      "image": "assets/images/canh-09-rung-hoi-sinh.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-2-seven-silver-peaks.md"
+        },
+        "level_1": "level-1-full-text/book-2-seven-silver-peaks.md",
+        "level_2": "level-2-detailed-outline/book-2-seven-silver-peaks.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-09-rung-hoi-sinh.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-2-chuong-18",
+      "global_number": 32,
+      "book_id": "quyen-2",
+      "chapter_number": 18,
+      "section": "Phần I",
+      "title": "Ngày Hội Đèn Sương Dưới Mái Rễ Xanh",
+      "is_epilogue": false,
+      "illustration_id": "tranh-09",
+      "image": "assets/images/canh-09-rung-hoi-sinh.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-2-seven-silver-peaks.md"
+        },
+        "level_1": "level-1-full-text/book-2-seven-silver-peaks.md",
+        "level_2": "level-2-detailed-outline/book-2-seven-silver-peaks.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-09-rung-hoi-sinh.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-3-chuong-01",
+      "global_number": 33,
+      "book_id": "quyen-3",
+      "chapter_number": 1,
+      "section": "Phần I: Làng Rễ Cây Và Phiên Tòa Dưới Đất",
+      "title": "Những Trò Nghịch Ngợm Dưới Vòm Lá Rừng",
+      "is_epilogue": false,
+      "illustration_id": "tranh-10",
+      "image": "assets/images/canh-10-hoi-dong-re-cay.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-3-deep-earth-kingdoms.md"
+        },
+        "level_1": "level-1-full-text/book-3-deep-earth-kingdoms.md",
+        "level_2": "level-2-detailed-outline/book-3-deep-earth-kingdoms.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-10-hoi-dong-re-cay.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-3-chuong-02",
+      "global_number": 34,
+      "book_id": "quyen-3",
+      "chapter_number": 2,
+      "section": "Phần I: Làng Rễ Cây Và Phiên Tòa Dưới Đất",
+      "title": "Hạt Dẻ Rừng Lăn Xuống Bếp Than Của Bác Xá Xị",
+      "is_epilogue": false,
+      "illustration_id": "tranh-10",
+      "image": "assets/images/canh-10-hoi-dong-re-cay.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-3-deep-earth-kingdoms.md"
+        },
+        "level_1": "level-1-full-text/book-3-deep-earth-kingdoms.md",
+        "level_2": "level-2-detailed-outline/book-3-deep-earth-kingdoms.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-10-hoi-dong-re-cay.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-3-chuong-03",
+      "global_number": 35,
+      "book_id": "quyen-3",
+      "chapter_number": 3,
+      "section": "Phần I: Làng Rễ Cây Và Phiên Tòa Dưới Đất",
+      "title": "Phiên Họp Dưới Vòm Đá Ngầm Của Hội Đồng Rễ Cây",
+      "is_epilogue": false,
+      "illustration_id": "tranh-10",
+      "image": "assets/images/canh-10-hoi-dong-re-cay.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-3-deep-earth-kingdoms.md"
+        },
+        "level_1": "level-1-full-text/book-3-deep-earth-kingdoms.md",
+        "level_2": "level-2-detailed-outline/book-3-deep-earth-kingdoms.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-10-hoi-dong-re-cay.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-3-chuong-04",
+      "global_number": 36,
+      "book_id": "quyen-3",
+      "chapter_number": 4,
+      "section": "Phần I: Làng Rễ Cây Và Phiên Tòa Dưới Đất",
+      "title": "Chiếc Búa Đồng Bị Giấu Và Lời Nói Thật Muộn Màng",
+      "is_epilogue": false,
+      "illustration_id": "tranh-10",
+      "image": "assets/images/canh-10-hoi-dong-re-cay.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-3-deep-earth-kingdoms.md"
+        },
+        "level_1": "level-1-full-text/book-3-deep-earth-kingdoms.md",
+        "level_2": "level-2-detailed-outline/book-3-deep-earth-kingdoms.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-10-hoi-dong-re-cay.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-3-chuong-05",
+      "global_number": 37,
+      "book_id": "quyen-3",
+      "chapter_number": 5,
+      "section": "Phần I: Làng Rễ Cây Và Phiên Tòa Dưới Đất",
+      "title": "Án Phạt Rèn Luyện: Xuống Xứ Lòng Đất Sâu",
+      "is_epilogue": false,
+      "illustration_id": "tranh-11",
+      "image": "assets/images/canh-11-song-nhua-ho-phach.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-3-deep-earth-kingdoms.md"
+        },
+        "level_1": "level-1-full-text/book-3-deep-earth-kingdoms.md",
+        "level_2": "level-2-detailed-outline/book-3-deep-earth-kingdoms.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-11-song-nhua-ho-phach.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-3-chuong-06",
+      "global_number": 38,
+      "book_id": "quyen-3",
+      "chapter_number": 6,
+      "section": "Phần II: Những Tầng Khoáng Sản Và Lò Rèn Núi Mẹ",
+      "title": "Dòng Sông Nhựa Cây Hổ Phách Dưới Tầng Rễ Cái",
+      "is_epilogue": false,
+      "illustration_id": "tranh-11",
+      "image": "assets/images/canh-11-song-nhua-ho-phach.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-3-deep-earth-kingdoms.md"
+        },
+        "level_1": "level-1-full-text/book-3-deep-earth-kingdoms.md",
+        "level_2": "level-2-detailed-outline/book-3-deep-earth-kingdoms.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-11-song-nhua-ho-phach.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-3-chuong-07",
+      "global_number": 39,
+      "book_id": "quyen-3",
+      "chapter_number": 7,
+      "section": "Phần II: Những Tầng Khoáng Sản Và Lò Rèn Núi Mẹ",
+      "title": "Xưởng Vàng Sa Khoáng Trong Khe Đá Lấp Lánh",
+      "is_epilogue": false,
+      "illustration_id": "tranh-11",
+      "image": "assets/images/canh-11-song-nhua-ho-phach.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-3-deep-earth-kingdoms.md"
+        },
+        "level_1": "level-1-full-text/book-3-deep-earth-kingdoms.md",
+        "level_2": "level-2-detailed-outline/book-3-deep-earth-kingdoms.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-11-song-nhua-ho-phach.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-3-chuong-08",
+      "global_number": 40,
+      "book_id": "quyen-3",
+      "chapter_number": 8,
+      "section": "Phần II: Những Tầng Khoáng Sản Và Lò Rèn Núi Mẹ",
+      "title": "Vụ Trộm Hạt Vàng Trong Hang Cổ",
+      "is_epilogue": false,
+      "illustration_id": "tranh-12",
+      "image": "assets/images/canh-12-lo-ren-da-nong.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-3-deep-earth-kingdoms.md"
+        },
+        "level_1": "level-1-full-text/book-3-deep-earth-kingdoms.md",
+        "level_2": "level-2-detailed-outline/book-3-deep-earth-kingdoms.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-12-lo-ren-da-nong.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-3-chuong-09",
+      "global_number": 41,
+      "book_id": "quyen-3",
+      "chapter_number": 9,
+      "section": "Phần II: Những Tầng Khoáng Sản Và Lò Rèn Núi Mẹ",
+      "title": "Ánh Đèn Sự Thật Soi Rõ Chiếc Túi Rêu",
+      "is_epilogue": false,
+      "illustration_id": "tranh-12",
+      "image": "assets/images/canh-12-lo-ren-da-nong.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-3-deep-earth-kingdoms.md"
+        },
+        "level_1": "level-1-full-text/book-3-deep-earth-kingdoms.md",
+        "level_2": "level-2-detailed-outline/book-3-deep-earth-kingdoms.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-12-lo-ren-da-nong.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-3-chuong-10",
+      "global_number": 42,
+      "book_id": "quyen-3",
+      "chapter_number": 10,
+      "section": "Phần II: Những Tầng Khoáng Sản Và Lò Rèn Núi Mẹ",
+      "title": "Bước Xuống Lò Rèn Đá Nóng Của Núi Mẹ",
+      "is_epilogue": false,
+      "illustration_id": "tranh-12",
+      "image": "assets/images/canh-12-lo-ren-da-nong.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-3-deep-earth-kingdoms.md"
+        },
+        "level_1": "level-1-full-text/book-3-deep-earth-kingdoms.md",
+        "level_2": "level-2-detailed-outline/book-3-deep-earth-kingdoms.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-12-lo-ren-da-nong.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-3-chuong-11",
+      "global_number": 43,
+      "book_id": "quyen-3",
+      "chapter_number": 11,
+      "section": "Phần II: Những Tầng Khoáng Sản Và Lò Rèn Núi Mẹ",
+      "title": "Bài Học Giữ Nhịp Búa Và Ngọn Lửa Hiền Hòa",
+      "is_epilogue": false,
+      "illustration_id": "tranh-12",
+      "image": "assets/images/canh-12-lo-ren-da-nong.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-3-deep-earth-kingdoms.md"
+        },
+        "level_1": "level-1-full-text/book-3-deep-earth-kingdoms.md",
+        "level_2": "level-2-detailed-outline/book-3-deep-earth-kingdoms.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-12-lo-ren-da-nong.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-3-chuong-12",
+      "global_number": 44,
+      "book_id": "quyen-3",
+      "chapter_number": 12,
+      "section": "Phần III: Vương Quốc Vua Núi Thạch Nhũ Và Làng Người Bìa Rừng",
+      "title": "Tới Trước Ngai Đá Vôi Của Vua Núi Thạch Nhũ",
+      "is_epilogue": false,
+      "illustration_id": "tranh-13",
+      "image": "assets/images/canh-13-vuon-hoa-pha-le.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-3-deep-earth-kingdoms.md"
+        },
+        "level_1": "level-1-full-text/book-3-deep-earth-kingdoms.md",
+        "level_2": "level-2-detailed-outline/book-3-deep-earth-kingdoms.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-13-vuon-hoa-pha-le.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-3-chuong-13",
+      "global_number": 45,
+      "book_id": "quyen-3",
+      "chapter_number": 13,
+      "section": "Phần III: Vương Quốc Vua Núi Thạch Nhũ Và Làng Người Bìa Rừng",
+      "title": "Khu Vườn Kỳ Diệu Toàn Cây Đá Và Hoa Thạch Anh",
+      "is_epilogue": false,
+      "illustration_id": "tranh-13",
+      "image": "assets/images/canh-13-vuon-hoa-pha-le.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-3-deep-earth-kingdoms.md"
+        },
+        "level_1": "level-1-full-text/book-3-deep-earth-kingdoms.md",
+        "level_2": "level-2-detailed-outline/book-3-deep-earth-kingdoms.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-13-vuon-hoa-pha-le.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-3-chuong-14",
+      "global_number": 46,
+      "book_id": "quyen-3",
+      "chapter_number": 14,
+      "section": "Phần III: Vương Quốc Vua Núi Thạch Nhũ Và Làng Người Bìa Rừng",
+      "title": "Lời Nhắn Gửi Về Thế Giới Mặt Trời Bên Trên",
+      "is_epilogue": false,
+      "illustration_id": "tranh-13",
+      "image": "assets/images/canh-13-vuon-hoa-pha-le.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-3-deep-earth-kingdoms.md"
+        },
+        "level_1": "level-1-full-text/book-3-deep-earth-kingdoms.md",
+        "level_2": "level-2-detailed-outline/book-3-deep-earth-kingdoms.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-13-vuon-hoa-pha-le.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-3-chuong-15",
+      "global_number": 47,
+      "book_id": "quyen-3",
+      "chapter_number": 15,
+      "section": "Phần III: Vương Quốc Vua Núi Thạch Nhũ Và Làng Người Bìa Rừng",
+      "title": "Tí Tách Lần Đầu Bước Lên Làng Người Ở Bìa Rừng",
+      "is_epilogue": false,
+      "illustration_id": "tranh-14",
+      "image": "assets/images/canh-14-lang-nguoi-bia-rung.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-3-deep-earth-kingdoms.md"
+        },
+        "level_1": "level-1-full-text/book-3-deep-earth-kingdoms.md",
+        "level_2": "level-2-detailed-outline/book-3-deep-earth-kingdoms.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-14-lang-nguoi-bia-rung.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-3-chuong-16",
+      "global_number": 48,
+      "book_id": "quyen-3",
+      "chapter_number": 16,
+      "section": "Phần III: Vương Quốc Vua Núi Thạch Nhũ Và Làng Người Bìa Rừng",
+      "title": "Chiếc Vòng Bạc Gia Truyền Rơi Bên Bờ Suối Cạn",
+      "is_epilogue": false,
+      "illustration_id": "tranh-14",
+      "image": "assets/images/canh-14-lang-nguoi-bia-rung.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-3-deep-earth-kingdoms.md"
+        },
+        "level_1": "level-1-full-text/book-3-deep-earth-kingdoms.md",
+        "level_2": "level-2-detailed-outline/book-3-deep-earth-kingdoms.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-14-lang-nguoi-bia-rung.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-3-chuong-17",
+      "global_number": 49,
+      "book_id": "quyen-3",
+      "chapter_number": 17,
+      "section": "Phần III: Vương Quốc Vua Núi Thạch Nhũ Và Làng Người Bìa Rừng",
+      "title": "Những Cơn Bão Gió Trước Cửa Lều Bé Mây Nhỏ",
+      "is_epilogue": false,
+      "illustration_id": "tranh-14",
+      "image": "assets/images/canh-14-lang-nguoi-bia-rung.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-3-deep-earth-kingdoms.md"
+        },
+        "level_1": "level-1-full-text/book-3-deep-earth-kingdoms.md",
+        "level_2": "level-2-detailed-outline/book-3-deep-earth-kingdoms.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-14-lang-nguoi-bia-rung.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-3-chuong-18",
+      "global_number": 50,
+      "book_id": "quyen-3",
+      "chapter_number": 18,
+      "section": "Phần III: Vương Quốc Vua Núi Thạch Nhũ Và Làng Người Bìa Rừng",
+      "title": "Lặng Lẽ Trả Lại Kỷ Vật Trên Bệ Cửa Sổ Đêm Khuya",
+      "is_epilogue": false,
+      "illustration_id": "tranh-14",
+      "image": "assets/images/canh-14-lang-nguoi-bia-rung.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-3-deep-earth-kingdoms.md"
+        },
+        "level_1": "level-1-full-text/book-3-deep-earth-kingdoms.md",
+        "level_2": "level-2-detailed-outline/book-3-deep-earth-kingdoms.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-14-lang-nguoi-bia-rung.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-3-chuong-19",
+      "global_number": 51,
+      "book_id": "quyen-3",
+      "chapter_number": 19,
+      "section": "Phần III: Vương Quốc Vua Núi Thạch Nhũ Và Làng Người Bìa Rừng",
+      "title": "Chú Chó Vàng Thấy Bóng Tinh Linh Dưới Ánh Trăng",
+      "is_epilogue": false,
+      "illustration_id": "tranh-15",
+      "image": "assets/images/canh-15-cuu-vem-xam.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-3-deep-earth-kingdoms.md"
+        },
+        "level_1": "level-1-full-text/book-3-deep-earth-kingdoms.md",
+        "level_2": "level-2-detailed-outline/book-3-deep-earth-kingdoms.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-15-cuu-vem-xam.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-3-chuong-20",
+      "global_number": 52,
+      "book_id": "quyen-3",
+      "chapter_number": 20,
+      "section": "Phần IV: Trở Về Hội Đồng Lớn Và Ngọn Đèn Thạch Anh",
+      "title": "Trở Về Hội Đồng Lớn Khi Vẹm Xám Bị Mắc Kẹt Trong Bẫy Đá",
+      "is_epilogue": false,
+      "illustration_id": "tranh-15",
+      "image": "assets/images/canh-15-cuu-vem-xam.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-3-deep-earth-kingdoms.md"
+        },
+        "level_1": "level-1-full-text/book-3-deep-earth-kingdoms.md",
+        "level_2": "level-2-detailed-outline/book-3-deep-earth-kingdoms.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-15-cuu-vem-xam.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-3-chuong-21",
+      "global_number": 53,
+      "book_id": "quyen-3",
+      "chapter_number": 21,
+      "section": "Phần IV: Trở Về Hội Đồng Lớn Và Ngọn Đèn Thạch Anh",
+      "title": "Tiếng Hát Của Đá Và Khoảnh Khắc Vẹm Xám Hối Cải",
+      "is_epilogue": false,
+      "illustration_id": "tranh-15",
+      "image": "assets/images/canh-15-cuu-vem-xam.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-3-deep-earth-kingdoms.md"
+        },
+        "level_1": "level-1-full-text/book-3-deep-earth-kingdoms.md",
+        "level_2": "level-2-detailed-outline/book-3-deep-earth-kingdoms.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-15-cuu-vem-xam.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-3-chuong-22",
+      "global_number": 54,
+      "book_id": "quyen-3",
+      "chapter_number": 22,
+      "section": "Phần IV: Trở Về Hội Đồng Lớn Và Ngọn Đèn Thạch Anh",
+      "title": "Ngọn Đèn Thạch Anh Thật Trên Mũ Của Tí Tách",
+      "is_epilogue": false,
+      "illustration_id": "tranh-16",
+      "image": "assets/images/canh-16-ngon-den-thach-anh.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-3-deep-earth-kingdoms.md"
+        },
+        "level_1": "level-1-full-text/book-3-deep-earth-kingdoms.md",
+        "level_2": "level-2-detailed-outline/book-3-deep-earth-kingdoms.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-16-ngon-den-thach-anh.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-3-chuong-23",
+      "global_number": 55,
+      "book_id": "quyen-3",
+      "chapter_number": 23,
+      "section": "Phần IV: Trở Về Hội Đồng Lớn Và Ngọn Đèn Thạch Anh",
+      "title": "Một Đêm Đón Xuân Trên Toàn Dải Núi Rừng",
+      "is_epilogue": false,
+      "illustration_id": "tranh-16",
+      "image": "assets/images/canh-16-ngon-den-thach-anh.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-3-deep-earth-kingdoms.md"
+        },
+        "level_1": "level-1-full-text/book-3-deep-earth-kingdoms.md",
+        "level_2": "level-2-detailed-outline/book-3-deep-earth-kingdoms.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-16-ngon-den-thach-anh.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    },
+    {
+      "id": "quyen-3-chuong-24",
+      "global_number": 56,
+      "book_id": "quyen-3",
+      "chapter_number": 24,
+      "section": "Phần IV: Trở Về Hội Đồng Lớn Và Ngọn Đèn Thạch Anh",
+      "title": "Người Gác Rễ Trung Thành Dưới Bóng Rừng Xanh",
+      "is_epilogue": false,
+      "illustration_id": "tranh-16",
+      "image": "assets/images/canh-16-ngon-den-thach-anh.png",
+      "levels": {
+        "level_0": {
+          "overview": "level-0-context/00-epic-soul-overview.md",
+          "book": "level-0-context/book-3-deep-earth-kingdoms.md"
+        },
+        "level_1": "level-1-full-text/book-3-deep-earth-kingdoms.md",
+        "level_2": "level-2-detailed-outline/book-3-deep-earth-kingdoms.md",
+        "level_3": "level-3-summary-outline/chapter-summaries.md",
+        "level_4": {
+          "gallery": "level-4-visual-prompts/illustration-gallery.md",
+          "image": "assets/images/canh-16-ngon-den-thach-anh.png",
+          "prompt_spec": "level-4-visual-prompts/prompts-16-scenes.md"
+        }
+      }
+    }
+  ]
+}
